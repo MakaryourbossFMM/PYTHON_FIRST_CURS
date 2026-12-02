@@ -27,3 +27,11 @@
 #     Цифр: 7
 
 # Решение
+input_number = int(input("Натуральное число: "))
+count = 0
+
+while input_number > 0:
+    count += 1
+    input_number //= 10
+
+print(f"Цифр: {count}")

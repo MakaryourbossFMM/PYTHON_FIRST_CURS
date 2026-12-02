@@ -33,3 +33,11 @@
 #     10! = 3628800
 
 # Решение
+input = int(input("Число n: "))
+if input == 0:
+    print(f"{input}! = 1")
+else:
+    factorial = 1
+    for i in range(1, input + 1):
+        factorial *= i
+    print(f"{input}! = {factorial}")

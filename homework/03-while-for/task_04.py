@@ -27,3 +27,11 @@
 #     Сумма цифр: 3
 
 # Решение
+input_number = int(input("Номер заказа: "))
+sum_of_numbers = 0
+
+while input_number > 0:
+    sum_of_numbers += input_number % 10
+    input_number //= 10
+
+print(f"Сумма цифр: {sum_of_numbers}")

@@ -35,3 +35,12 @@
 #     Итого: 999 руб.
 
 # Решение
+pokupki = int(input("Число покупок: "))
+total = 0
+for i in range(pokupki):
+    price = int(input("Цена покупки, руб.: "))
+    if i == 0:
+        total = price
+    else:
+        total += price
+print(f"Итого: {total} руб.")

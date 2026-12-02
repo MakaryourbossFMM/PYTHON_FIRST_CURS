@@ -35,3 +35,12 @@
 #     Всего шагов: 12000
 
 # Решение
+days = int(input("Сколько дней вы хотите ввести? "))
+total_steps = 0
+
+while days > 0:
+    steps = int(input("Шаги за день (0 — конец): "))
+    total_steps += steps
+    days -= 1
+    
+print(f"Всего шагов: {total_steps}")

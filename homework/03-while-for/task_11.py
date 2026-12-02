@@ -27,3 +27,10 @@
 #     Дороже порога: 6
 
 # Решение
+price = [120, 80, 450, 45, 990, 300]
+porog = int(input("Порог цены, руб.: "))
+count = 0
+for i in price:
+    if i > porog:
+        count += 1
+print(f"Дороже порога: {count}")

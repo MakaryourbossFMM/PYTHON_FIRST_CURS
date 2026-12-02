@@ -46,3 +46,20 @@
 #     Средний балл: 4.50
 
 # Решение
+skok_ocenka = int(input("Сколько оценок всего вы хотите ввести? "))
+sum_of_grades = 0
+count_of_grades = 0
+
+while skok_ocenka > 0:
+    ocenka = int(input("Оценка (0 — конец): "))
+    if ocenka == 0:
+        break
+    sum_of_grades += ocenka
+    count_of_grades += 1
+    skok_ocenka -= 1
+
+if count_of_grades > 0:
+    average_grade = sum_of_grades / count_of_grades
+    print(f"Средний балл: {average_grade:.2f}")
+else:
+    print("Оценок нет")

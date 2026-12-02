@@ -35,3 +35,15 @@
 #     Доступ разрешён
 
 # Решение
+input_pin = input("PIN-код: ")
+attempts = 0
+while attempts < 3:
+    if input_pin == "4821":
+        print("Доступ разрешён")
+        break
+    else:
+        attempts += 1
+        if attempts < 3:
+            input_pin = input("PIN-код: ")
+else:
+    print("Карта заблокирована")

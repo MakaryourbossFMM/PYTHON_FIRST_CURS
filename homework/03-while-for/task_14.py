@@ -47,3 +47,14 @@
 #     Среднее: 7.00
 
 # Решение
+number_of_readings = int(input("Число показаний: "))
+min_reading = None
+total = 0
+for i in range(number_of_readings):
+    reading = int(input("Показание, °C: "))
+    total += reading
+    if min_reading is None or reading < min_reading:
+        min_reading = reading
+average = total / number_of_readings
+print(f"Минимум: {min_reading}")
+print(f"Среднее: {average:.2f}")

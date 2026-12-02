@@ -48,3 +48,18 @@
 #     Попытки закончились
 
 # Решение
+number = 37
+attempts = 5
+dogatka = int(input("Ваша догадка: "))
+for i in range(1, attempts + 1):
+    if dogatka < number:
+        print("Больше")
+    elif dogatka > number:
+        print("Меньше")
+    else:
+        print(f"Угадано с попытки {i}")
+        break
+    if i < attempts:
+        dogatka = int(input("Ваша догадка: "))
+else:
+    print("Попытки закончились")
