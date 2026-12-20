@@ -32,3 +32,7 @@
 #   
 
 # Решение
+n = int(input())
+entries = [input() for _ in range(n)]
+for entry in reversed(entries):
+    print(entry)

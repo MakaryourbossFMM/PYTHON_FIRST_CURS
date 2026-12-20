@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+
+count = int(input())
+items = []
+for i in range(count):
+    items.append(input())
+
+if items:
+    del items[-1]
+print(items)

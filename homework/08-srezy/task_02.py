@@ -30,3 +30,7 @@
 #   [1, 1]
 
 # Решение
+measurements = []
+for i in range(6):
+    measurements.append(int(input()))
+print(measurements[-2:])

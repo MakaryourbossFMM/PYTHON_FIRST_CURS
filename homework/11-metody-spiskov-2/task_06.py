@@ -28,3 +28,10 @@
 #   Позиция: 1
 
 # Решение
+n=int(input())
+items=[]
+for i in range(n):
+    items.append(input())
+search=input()
+idx=items.index(search)
+print(f"Позиция: {idx+1}")

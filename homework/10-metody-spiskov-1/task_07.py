@@ -39,3 +39,14 @@
 #   Всего: 1
 
 # Решение
+first_count = int(input().strip())
+first_items = []
+for i in range(first_count):
+    first_items.append(int(input().strip()))
+second_count = int(input().strip())
+second_items = []
+for i in range(second_count):
+    second_items.append(int(input().strip()))
+first_items.extend(second_items)
+print(first_items)
+print(f"Всего: {len(first_items)}")

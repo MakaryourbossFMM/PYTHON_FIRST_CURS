@@ -38,3 +38,11 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+# Решение
+scores = []
+for i in range(5):
+    scores.append(int(input()))
+
+middle_scores = scores[1:-1]
+average = sum(middle_scores) / len(middle_scores)
+print("Итоговая оценка:", round(average, 2))

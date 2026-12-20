@@ -26,3 +26,10 @@
 #   29.02.2024
 
 # Решение
+# Решение
+date_str = input()
+year_slice = date_str[0:4]
+month_slice = date_str[4:6]
+day_slice = date_str[6:8]
+
+print(f"{day_slice}.{month_slice}.{year_slice}")

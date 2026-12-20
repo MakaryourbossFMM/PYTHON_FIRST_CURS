@@ -29,3 +29,11 @@
 #   [101, 102, 103, 999]
 
 # Решение
+boxes = [101, 102, 103]
+count = int(input().strip())
+new_boxes = []
+for i in range(count):
+    new_boxes.append(int(input().strip()))
+if new_boxes:
+    boxes.extend(new_boxes)
+print(boxes)

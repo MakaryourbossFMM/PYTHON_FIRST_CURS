@@ -20,3 +20,11 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+# Решение
+train_ticket = input()
+train_number_slice = train_ticket[0:4]
+wagon_class_slice = train_ticket[4:5]
+wagon_number_slice = train_ticket[5:7]
+seat_letter_slice = train_ticket[7:8]
+
+print(f"Поезд {train_number_slice}, вагон {wagon_number_slice}, класс {wagon_class_slice}, место {seat_letter_slice}")

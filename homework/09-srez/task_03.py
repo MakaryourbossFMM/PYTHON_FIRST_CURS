@@ -41,3 +41,17 @@
 #   [8, 6, 4]
 
 # Решение
+# Решение
+start = int(input())
+stop = int(input())
+step = int(input())
+
+sliceslice = slice(start, stop, step)
+
+print(f"start: {start}")
+print(f"stop: {stop}")
+print(f"step: {step}")
+
+test_list = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+result = test_list[sliceslice]
+print(result)

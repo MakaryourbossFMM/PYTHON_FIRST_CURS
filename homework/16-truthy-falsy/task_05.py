@@ -28,3 +28,11 @@
 #   Заполнено: 0
 
 # Решение
+
+count = int(input())
+filled = 0
+for i in range(count):
+    line = input()
+    if line:
+        filled+=1
+print(f"Заполнено: {filled}")

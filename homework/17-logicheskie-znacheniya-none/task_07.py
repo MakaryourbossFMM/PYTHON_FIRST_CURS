@@ -30,3 +30,9 @@
 #   Обычная очередь
 
 # Решение
+n = int(input())
+marks = [input() for _ in range(n)]
+if n > 0 and marks[0] == 'срочно':
+    print('Начать со срочного')
+else:
+    print('Обычная очередь')

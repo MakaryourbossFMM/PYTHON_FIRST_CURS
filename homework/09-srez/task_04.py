@@ -26,3 +26,10 @@
 #   Призёры: XYZ
 
 # Решение
+# Решение
+results_str = input()
+slice_first_three = slice(3)
+
+first_three = results_str[slice_first_three]
+
+print(f"Призёры: {first_three}")

@@ -29,3 +29,12 @@
 #   Очередь пуста
 
 # Решение
+
+n = int(input())
+names = []
+for i in range(n):
+    names.append(input())
+if names:
+    print(f"Первым обслужат: {names[0]}")
+else:
+    print("Очередь пуста")

@@ -33,3 +33,11 @@
 #   Закончилось позиций: 0
 
 # Решение
+
+n = int(input())
+finished = 0
+for i in range(n):
+    amount = int(input())
+    if not amount:
+        finished+=1
+print(f"Закончилось позиций: {finished}")

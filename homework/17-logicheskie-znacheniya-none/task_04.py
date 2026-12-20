@@ -28,3 +28,8 @@
 #   Телефон для связи: не указан
 
 # Решение
+m = input()
+h = input()
+w = input()
+phone = m or h or w or "не указан"
+print(f"Телефон для связи: {phone}")

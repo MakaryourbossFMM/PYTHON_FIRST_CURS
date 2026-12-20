@@ -34,3 +34,10 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input())
+count = 0
+for i in range(n):
+    score = int(input())
+    if score == 5:
+        count += 1
+print(f"Пятёрок: {count}")

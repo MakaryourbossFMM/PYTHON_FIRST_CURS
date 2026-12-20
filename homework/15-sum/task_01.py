@@ -30,3 +30,9 @@
 #   Итого: 0
 
 # Решение
+total = 0
+n = int(input())
+for i in range(n):
+    price = int(input())
+    total += price
+print(f"Итого: {total}")

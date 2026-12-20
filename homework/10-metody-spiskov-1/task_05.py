@@ -22,3 +22,9 @@
 #   Черновик: ['Математика', 'Физика', 'История', 'Химия']
 
 # Решение
+schedule = ["Математика", "Физика", "История"]
+extra = input().strip()
+draft = schedule.copy()
+draft.append(extra)
+print(f"Основное: {schedule}")
+print(f"Черновик: {draft}")

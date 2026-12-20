@@ -26,3 +26,9 @@
 #   В наличии: 1
 
 # Решение
+
+amount = int(input())
+if amount:
+    print(f"В наличии: {amount}")
+else:
+    print("Товар закончился")

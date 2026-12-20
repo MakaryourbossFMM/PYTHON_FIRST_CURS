@@ -30,3 +30,13 @@
 #   
 
 # Решение
+# Решение
+n = int(input())
+schedule = [input() for _ in range(n)]
+
+for line in schedule:
+    start_slice = slice(0, 5)
+    end_slice = slice(6, 10)
+    room_slice = slice(12, None)
+
+    print(f"ауд.{room_slice}: начало {start_slice}, конец {end_slice}")

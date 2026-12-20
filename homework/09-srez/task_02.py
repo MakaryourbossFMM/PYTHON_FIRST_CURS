@@ -24,3 +24,12 @@
 #   Цвет: WHT
 
 # Решение
+# Решение
+article = input()
+category_slice = article[0:2]
+number_slice = article[3:7]
+color_slice = article[8:]
+
+print(f"Вид: {category_slice}")
+print(f"Номер: {number_slice}")
+print(f"Цвет: {color_slice}")

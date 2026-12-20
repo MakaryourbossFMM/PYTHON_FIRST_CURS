@@ -33,3 +33,9 @@
 #   Баланс: 250
 
 # Решение
+balance = int(input())
+ops = int(input())
+total = balance
+for i in range(ops):
+    total += int(input())
+print(f"Баланс: {total}")

@@ -32,3 +32,11 @@
 #   Товаров: 1
 
 # Решение
+shopping_list = []
+while True:
+    item = input().strip()
+    if item == 'хватит':
+        break
+    shopping_list.append(item)
+print(shopping_list)
+print(f"Товаров: {len(shopping_list)}")

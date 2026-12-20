@@ -30,3 +30,8 @@
 #   Сидоров: 2
 
 # Решение
+n = int(input())
+names = [input() for _ in range(n)]
+grades = [input() for _ in range(n)]
+for i in range(n):
+    print(f"{names[i]}: {grades[i]}")

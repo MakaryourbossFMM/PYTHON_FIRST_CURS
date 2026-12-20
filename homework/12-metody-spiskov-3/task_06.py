@@ -43,3 +43,13 @@
 #   ['а', 'в']
 
 # Решение
+
+count = int(input())
+log = []
+for i in range(count):
+    log.append(input())
+first = int(input())
+last = int(input())
+
+del log[first-1:last]
+print(log)

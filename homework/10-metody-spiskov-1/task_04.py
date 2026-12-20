@@ -26,3 +26,7 @@
 #   ['Орлов', 'Серова', 'Ким']
 
 # Решение
+patients = ["Орлов", "Серова", "Ким", "Попов"]
+name = input().strip()
+patients.remove(name)
+print(patients)

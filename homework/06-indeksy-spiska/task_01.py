@@ -26,3 +26,11 @@
 #   [5, 5, 5, 5]
 
 # Решение
+scores = []
+for i in range(4):
+    scores.append(int(input()))
+
+for i in range(4):
+    scores[i] += 5
+
+print(scores)

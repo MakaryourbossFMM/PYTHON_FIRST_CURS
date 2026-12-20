@@ -35,3 +35,14 @@
 #   Все ответы пустые
 
 # Решение
+
+n = int(input())
+found = False
+for i in range(n):
+    ans = input()
+    if ans:
+        print(f"Первый ответ: №{i+1}, {ans}")
+        found = True
+        break
+if not found:
+    print("Все ответы пустые")

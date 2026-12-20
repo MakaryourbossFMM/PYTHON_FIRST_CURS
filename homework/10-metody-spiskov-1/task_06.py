@@ -46,3 +46,17 @@
 #   [70]
 
 # Решение
+prices = []
+count = int(input().strip())
+for i in range(count):
+    prices.append(int(input().strip()))
+new_price = int(input().strip())
+inserted = False
+for i in range(len(prices)):
+    if new_price <= prices[i]:
+        prices.insert(i, new_price)
+        inserted = True
+        break
+if not inserted:
+    prices.append(new_price)
+print(prices)

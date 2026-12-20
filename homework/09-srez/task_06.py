@@ -29,3 +29,15 @@
 #   С конца:
 
 # Решение
+# Решение
+weekly_workouts = input()
+days_count = len(weekly_workouts)
+
+even_days_slice = slice(None, None, 2)
+last_day_slice = slice(-1, None)
+
+even_days = weekly_workouts[even_days_slice]
+last_day = weekly_workouts[last_day_slice]
+
+print(f"Через день: {even_days}")
+print(f"С конца: {last_day}")
